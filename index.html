@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Js</title>
+    <link rel="stylesheet" href="styleme.css" />
+  </head>
+  <body>
+    <div class="crud">
+      <div class="head">
+        <h2 class="header">Product Managment System</h2>
+        <button id="toggleMode">Switch to Dark Mode</button>
+      </div>
+      <div class="inputs">
+        <div class="inputWrapper">
+          <label class="req" for="title">Title <span>*</span></label>
+          <input type="text" id="title" placeholder=" " required />
+        </div>
+
+        <div class="price">
+          <div class="inputWrapper">
+            <label class="req" for="price">Price <span>*</span></label>
+            <input
+              onkeyup="getTotal()"
+              type="number"
+              id="price"
+              placeholder=" "
+              required
+            />
+          </div>
+
+          <div class="inputWrapper">
+            <label for="taxes">Taxes</label>
+            <input
+              onkeyup="getTotal()"
+              type="number"
+              id="taxes"
+              placeholder=" "
+            />
+          </div>
+
+          <div class="inputWrapper">
+            <label for="ads">Ads</label>
+            <input
+              onkeyup="getTotal()"
+              type="number"
+              id="ads"
+              placeholder=" "
+            />
+          </div>
+
+          <div class="inputWrapper">
+            <label for="discount">Discount</label>
+            <input
+              onkeyup="getTotal()"
+              type="number"
+              id="discount"
+              placeholder=" "
+            />
+          </div>
+          <span id="total">Total: </span>
+        </div>
+        <div class="inputWrapper">
+          <label for="count">Count</label>
+          <input type="number" id="count" placeholder=" " />
+        </div>
+        <div class="inputWrapper">
+          <label class="req" for="category">Category <span>*</span></label>
+          <input type="text" id="category" placeholder=" " required />
+        </div>
+
+        <button id="submit">Create</button>
+      </div>
+      <div class="outputs">
+        <div class="searchBlock">
+          <div class="inputWrapper">
+            <label for="search">Search</label>
+            <input
+              onkeyup="searchData(this.value)"
+              type="text"
+              id="search"
+              placeholder=" "
+            />
+          </div>
+
+          <div class="btnSearch">
+            <button onclick="getSearchMood(this.id)" id="searchByTitle">
+              Search By Title
+            </button>
+            <button onclick="getSearchMood(this.id)" id="searchByCategory">
+              Search By Category
+            </button>
+          </div>
+          <div id="deleteAll"></div>
+          <table>
+            <tr>
+              <th>id</th>
+              <th>Title</th>
+              <th>Price</th>
+              <th>Taxes</th>
+              <th>ads</th>
+              <th>Discount</th>
+              <th>Total</th>
+              <th>Category</th>
+              <th>Update</th>
+              <th>Delete</th>
+            </tr>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!-- <script src="main.js"></script> -->
+    <script src="scriptme.js"></script>
+  </body>
+</html>
